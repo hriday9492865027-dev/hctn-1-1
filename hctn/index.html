@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slayer Hackathon - Final Selection 2026</title>
+    <!-- Meta Tags -->
+    <meta name="description" content="Join the Final Selection Hackathon. Unleash your breathing style and build the future of technology in this Demon Slayer themed event.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shojumaru&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Particles.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+
+    <!-- Navigation Header -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">SLAYER <span class="accent">HACK</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Entrance</a></li>
+                <li><a href="#about">Final Selection</a></li>
+                <li><a href="#registration">Registration</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content" data-aos="zoom-out" data-aos-duration="1000">
+            <h1 class="main-title">FINAL SELECTION</h1>
+            <p class="hackathon-dates">OCTOBER 24-26, 2026</p>
+            <p class="tagline">Unleash your code. Master your breathing style. Conquer the night.</p>
+            <a href="#registration" class="thunder-btn">Join the Corps</a>
+        </div>
+        <img src="assets/tanjiro.png" alt="Tanjiro Kamado" class="char-img tanjiro-img" data-aos="fade-left" data-aos-duration="1200">
+    </section>
+
+    <!-- About/Rules Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">The Final Selection</h2>
+            <div class="rules-grid">
+                <!-- Card 1: Theme -->
+                <div class="info-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon">⚔️</div>
+                    <h3>The Theme</h3>
+                    <p>Harness the power of Ancient Arts and Modern Technology. Build solutions that protect humanity and innovate for a better tomorrow.</p>
+                </div>
+                <!-- Card 2: Rules -->
+                <div class="info-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon">📜</div>
+                    <h3>The Rules</h3>
+                    <p>Teams of 1-4 slayers. All code must be forged during the event. Use of external libraries is permitted, but the core essence must be yours.</p>
+                </div>
+                <!-- Card 3: Prizes -->
+                <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon">🏆</div>
+                    <h3>The Rewards</h3>
+                    <p>Rank amongst the Hashiras. Prizes include high-end gear, exclusive Nichirin-themed rewards, and a path to the Demon Slayer Corps.</p>
+                </div>
+            </div>
+            <img src="assets/rengoku.png" alt="Kyojuro Rengoku" class="char-img rengoku-img" data-aos="slide-right" data-aos-duration="1200">
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration" class="registration-section">
+        <div class="container">
+            <h2 class="section-title">Slayer Registration</h2>
+            <div class="form-container" data-aos="fade-up">
+                <form action="https://formspree.io/f/placeholder" method="POST" class="registration-form">
+                    <div class="form-group">
+                        <label for="team-name">Team Name</label>
+                        <input type="text" id="team-name" name="team_name" placeholder="Enter your team name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="leader-name">Team Leader Name</label>
+                        <input type="text" id="leader-name" name="leader_name" placeholder="Hashira in charge" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Contact Email</label>
+                            <input type="email" id="email" name="email" placeholder="crow@slayer.corps" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="team-members">Number of Team Members</label>
+                            <input type="number" id="team-members" name="team_members" min="1" max="4" value="1">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="track">Breathing Style (Hackathon Track)</label>
+                        <select id="track" name="track">
+                            <option value="web-water">Web Dev (Water)</option>
+                            <option value="ai-thunder">AI/ML (Thunder)</option>
+                            <option value="blockchain-wind">Blockchain (Wind)</option>
+                            <option value="security-stone">Cybersecurity (Stone)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">Register Team</button>
+                </form>
+            </div>
+            <img src="assets/nezuko.png" alt="Nezuko Kamado" class="char-img nezuko-img" data-aos="zoom-in-left" data-aos-duration="1200">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Demon Slayer Hackathon. All Rights Reserved. Forged with passion.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">GitHub</a>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
